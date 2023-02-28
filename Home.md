@@ -4,9 +4,9 @@ Endpoint [Obtain Token](https://github.com/cevs89/challenge_katapult/wiki/_new)
 
 Endpoint [Register User](https://github.com/cevs89/challenge_katapult/wiki/_new)
 
-Endpoint [Banks Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Several Endpoints [Banks Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
 
-Endpoint [Provider Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Several Endpoints [Provider Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
 
 Endpoint [Show Dashboard](https://github.com/cevs89/challenge_katapult/wiki/_new)
 
