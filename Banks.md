@@ -28,8 +28,8 @@ Authorization: Token token_key
 
 ## cURL
 
-```javascript
-curl -X POST -H 'Content-Type: application/json' -H 'Authorization: Token f307d92798f0da17e2f812a127c9452ee8a87dea' -i http://localhost:8000/v1/banks/ --data '{
+```curl
+curl -X POST -H 'Content-Type: application/json' -H 'Authorization: Token <token_key>' -i http://localhost:8000/v1/banks/ --data '{
     "name": "BBVA"
 }'
 ```
@@ -109,11 +109,10 @@ Authorization: Token token_key
 
 ## cURL
 
-```javascript
-curl -X POST -H 'Content-Type: application/json' -H 'Authorization: Token f307d92798f0da17e2f812a127c9452ee8a87dea' -i http://localhost:8000/v1/banks/ --data '{
-    "name": "BBVA"
-}'
+```curl
+curl -X GET -H 'Content-Type: application/json' -H 'Authorization: Token <token_key>' -i http://localhost:8000/v1/banks/
 ```
+
 ## Response:
 
 ### Success
@@ -153,6 +152,13 @@ Method: `GET`
 Content-Type: application/json
 Authorization: Token token_key
 ```
+
+## cURL
+
+```curl
+curl -X GET -H 'Content-Type: application/json' -H 'Authorization: Token <token_key>' -i http://localhost:8000/v1/banks/4/
+```
+
 ## Response:
 
 ### Success
@@ -205,6 +211,15 @@ Authorization: Token token_key
 | Field | type data       |maxlength  | Required  |
 | ------|-----------------|-----------|-----------|
 | name  | String          | 50        | YES       |
+
+
+## cURL
+
+```curl
+curl -X PUT -H 'Content-Type: application/json' -H 'Authorization: Token <token_key>' -i http://localhost:8000/v1/banks/4/ --data '{
+    "name": "CARLOS"
+}'
+```
 
 ## Response:
 
@@ -278,6 +293,13 @@ Method: `GET`
 Content-Type: application/json
 Authorization: Token token_key
 ```
+
+## cURL
+
+```curl
+curl -X DELETE -H 'Content-Type: application/json' -H 'Authorization: Token <token_key>' -i http://localhost:8000/v1/banks/4/
+```
+
 ## Response:
 
 ### Success
