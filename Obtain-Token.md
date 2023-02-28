@@ -12,7 +12,6 @@ Method: `POST`
 
 ```javascript
 Content-Type: application/json
-Authorization: Token token_key
 ```
 
 ## Body Example:
