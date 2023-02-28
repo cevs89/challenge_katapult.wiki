@@ -1,14 +1,14 @@
 # Endpoint Available
 
-Endpoint [Obtain Token](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Endpoint [Obtain Token](https://github.com/cevs89/challenge_katapult/wiki/Obtain-Token)
 
-Endpoint [Register User](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Endpoint [Register User](https://github.com/cevs89/challenge_katapult/wiki/Register-User)
 
-Several Endpoints [Banks Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Several Endpoints [Banks Module](https://github.com/cevs89/challenge_katapult/wiki/Banks)
 
-Several Endpoints [Provider Module](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Several Endpoints [Provider Module](https://github.com/cevs89/challenge_katapult/wiki/Providers)
 
-Endpoint [Show Dashboard](https://github.com/cevs89/challenge_katapult/wiki/_new)
+Endpoint [Show Dashboard](https://github.com/cevs89/challenge_katapult/wiki/Show-Dashboard)
 
 ***
 # Initial requirements [IMPORTANT]
