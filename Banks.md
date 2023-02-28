@@ -163,7 +163,7 @@ Status Code: 400 Bad Requests
 ```
 ***
 
-# Banks Save [PUT]
+# Banks Update [PUT]
 
 URL_BASE : `"http://localhost or http://domain.com"`
 
@@ -249,7 +249,7 @@ msg:
 ```
 ***
 
-# Banks Details [DELETE]
+# Banks Delete [DELETE]
 
 URL_BASE : `"http://localhost or http://domain.com"`
 
