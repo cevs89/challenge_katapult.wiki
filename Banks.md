@@ -26,6 +26,13 @@ Authorization: Token token_key
 | ------|-----------------|-----------|-----------|
 | name  | String          | 50        | YES       |
 
+## cURL
+
+```javascript
+curl -X POST -H 'Content-Type: application/json' -H 'Authorization: Token f307d92798f0da17e2f812a127c9452ee8a87dea' -i http://localhost:8000/v1/banks/ --data '{
+    "name": "BBVA"
+}'
+```
 ## Response:
 
 ### Success
@@ -98,6 +105,14 @@ Method: `GET`
 ```javascript
 Content-Type: application/json
 Authorization: Token token_key
+```
+
+## cURL
+
+```javascript
+curl -X POST -H 'Content-Type: application/json' -H 'Authorization: Token f307d92798f0da17e2f812a127c9452ee8a87dea' -i http://localhost:8000/v1/banks/ --data '{
+    "name": "BBVA"
+}'
 ```
 ## Response:
 
